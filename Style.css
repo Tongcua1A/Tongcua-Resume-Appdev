@@ -1,0 +1,170 @@
+/* Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f3f4f6;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 2rem;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 3rem 1rem;
+  background-color: #111827;
+  color: #fff;
+  border-radius: 20px;
+  margin-bottom: 2rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: #9ca3af;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+/* Columns inside Resume */
+.columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.columns div {
+  flex: 1 1 300px;
+}
+
+/* Project List */
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.project-item {
+  background: #f9fafb;
+  padding: 1rem;
+  border-left: 4px solid #3b82f6;
+  border-radius: 8px;
+}
+
+/* Contact */
+a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-top: 2rem;
+}
+
+/* Hero Section (matches your screenshot style) */
+.hero {
+  position: relative;
+  background-color: #0f172a; /* deep navy */
+  color: #fff;
+  border-radius: 20px;
+  padding: 2.5rem 2rem 5rem; /* extra bottom padding for avatar overlap */
+  margin-bottom: 3.5rem;
+  overflow: visible;
+}
+
+.hero-inner {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.picture-box {
+  width: 160px;
+  height: 140px;
+  border-radius: 16px;
+  overflow: hidden; /* important */
+  flex-shrink: 0;
+}
+
+/* Make the image fill the box */
+.picture-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* fills box without distortion */
+  display: block;
+}
+
+/* Profile photo INSIDE the box */
+.profile-pic {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #ffffff;
+  background-color: #ffffff;
+}
+
+
+/* Text center area */
+.hero-text {
+  flex: 1;
+  text-align: center;
+}
+
+.hero-text h1 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.subtitle {
+  margin-top: 0.65rem;
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+
+/* Mobile adjustments */
+@media (max-width: 640px) {
+  .hero-inner {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .picture-box {
+    width: 180px;
+    height: 120px;
+  }
+
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+}
